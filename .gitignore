@@ -1,0 +1,72 @@
+# MathSegNet: keep Python modules in datasets/ and models/.
+# Local exam data, labels, rendered pages and run artifacts
+/data/
+/external_test/
+/results/
+/outputs/
+/runs/
+/models/weights/
+**/runs/detect/
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.tif
+*.tiff
+# Add only reviewed examples here for the README.
+!/docs/images/**/*.png
+!/docs/images/**/*.jpg
+!/docs/images/**/*.jpeg
+!/docs/images/**/*.webp
+
+# Model checkpoints, cached arrays and logs
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.cache
+*.log
+events.out.tfevents.*
+wandb/
+*.zip
+*.7z
+*.rar
+
+# Local secrets and databases
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+*.sqlite3
+*.db
+
+# Python, editors and operating system
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.conda/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+/output/
+/datasets/raw/
+.env.example
